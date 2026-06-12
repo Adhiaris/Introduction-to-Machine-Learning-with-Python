@@ -7,7 +7,7 @@
 
 This repository contains reproduced code, exercises, and notes based on the O'Reilly book *"Introduction to Machine Learning with Python"*. The goal is to provide a working, up-to-date environment for running the book's examples, with compatibility fixes for modern Python libraries.
 
-## 📋 Table of Contents
+## Table of Contents
 
 - [Prerequisites](#-prerequisites)
 - [Installation Guide](#-installation-guide)
@@ -19,7 +19,7 @@ This repository contains reproduced code, exercises, and notes based on the O'Re
 - [Dependencies](#-dependencies)
 - [Acknowledgments](#-acknowledgments)
 
-## 📋 Prerequisites
+## Prerequisites
 
 Make sure the following are installed on your system:
 
@@ -28,7 +28,7 @@ Make sure the following are installed on your system:
 * **Git**: For version control.
 * **Graphviz**: Required for decision tree visualization (see Troubleshooting).
 
-## 🛠 Installation Guide
+## Installation Guide
 
 The book uses a custom helper library called `mglearn`, written by the authors for simplified plotting and data loading.
 
@@ -85,7 +85,7 @@ If you prefer `pip`:
     pip install -r requirements.txt
     ```
 
-## 📂 Project Structure
+## Project Structure
 
 Organized by chapter to mirror the book's progression:
 
@@ -112,7 +112,7 @@ Organized by chapter to mirror the book's progression:
 
 ```
 
-## 🚀 Usage
+## Usage
 
 1. Activate your environment:
 ```bash
@@ -128,7 +128,7 @@ jupyter notebook
 
 3. Navigate to the desired chapter folder and open the `.ipynb` file.
 
-## ⚠️ Troubleshooting & Common Issues
+## Troubleshooting & Common Issues
 
 Since the book's publication, `scikit-learn` has undergone significant updates. Below are common issues and their fixes:
 
@@ -161,7 +161,7 @@ pip install memory_profiler
 
 ```
 
-## 📦 Dependencies
+## Dependencies
 
 Core requirements for this project:
 
@@ -177,7 +177,7 @@ graphviz
 
 ```
 
-## 👏 Acknowledgments
+## Acknowledgments
 
 * **Andreas C. Mueller & Sarah Guido**: For writing the excellent book that forms the foundation of this repository.
 * **scikit-learn community**: For maintaining the library used throughout.
